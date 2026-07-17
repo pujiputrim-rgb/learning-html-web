@@ -1,0 +1,53 @@
+body,
+html {
+    margin: 0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #7a715c;
+    height: 100%;
+    line-height: 1.6;
+}
+
+.navbar {
+    background-color: beige;
+    width:100%;
+    position: fixed;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+}
+
+nav {
+    padding-right: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+    color:rgb(69, 143, 116);
+}
+
+nav a:hover {
+    color: rgb(126, 118, 102);
+}
+
+.logo {
+    color: rgb(69, 143, 116);
+}
+
+.bg-1 {
+    background-image: url("forest-background.jpg");
+}
+.parallax {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
