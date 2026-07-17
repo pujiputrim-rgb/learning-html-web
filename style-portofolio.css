@@ -51,3 +51,22 @@ nav a:hover {
     background-size: cover;
     background-attachment: fixed;
 }
+.img-profile {
+    height: 150px;
+    width: 150px;
+    border-radius: 100%;
+    object-fit: cover;
+}
+.content {
+    background-color: rgb(69, 143, 116);
+    color: rgb(212, 192, 164);
+    padding: 40px;
+    border-radius: 5px;
+    width: 65%;
+}
+.content h1 {
+    font-size: 2rem;
+}
+.content p {
+    font-size: 1.5rem;
+}
