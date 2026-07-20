@@ -9,24 +9,124 @@
 
 <body>
     <header class="navbar">
-    <h2 class="logo">Portofolio</h2>
-    <nav>
-        <a href="">Home</a>
-        <a href="">About</a>
-        <a href="">Ability</a>
-        <a href="">Contact</a>
-    </nav>
+        <div class="nav-container">
+            <h2 class="logo">Portofolio</h2>
+            <button onclick="toggleNav()">☰</button>
+            <nav id="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#ability">Ability</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            </nav>
+        </div>
+
     </header>
     <section id="home" class="parallax bg-1">
         <div class="content">
             <h1>Halo, I'm Putri Meidiani</h1>
             <img class="img-profile" src="vege-cat.jpg" alt="" >
-            <p>with the silly lovely cat</p>
+            <p>web programming</p>
         </div>
         </section>
-    <section></section>
-    <section></section>
-    <section></section>
 
+    <!--section ability (background putih tulang + fitur pop-up)-->
+    <section id="ability" class="normal-section">
+        <div class="container">
+        <h1>Keahlian Saya</h1>
+        <div class="wrapper">
+            <div class="ability">
+                <h2>My Skills</h2>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                    <li>MYSQL</li>
+                    <li>PHP</li>
+                </ul>
+            </div>
+            <div class="ability">
+                <h2>My Experience</h2>
+                <ul>
+                    <li>Web Development</li>
+                    <li>Database Management</li>
+                    <li>Design UI/UX</li>
+                    <li>Customer Service</li>
+                    <li>Data Administration</li>
+                    <li>Barista</li>
+                </ul>
+            </div>
+        </div>
+        </div>
+    </section>
+    <!-- Section About (Background : Beige)-->
+    <section id="about" class="parallax bg-2">
+        <div class="content">
+            <h2>About Me</h2>
+            <div class="gallery">
+                <figure>
+                    <img src="melet-black-cat.jpg" alt="Gambar 1">
+                    <figcaption>Steve Meow</figcaption>
+                </figure>
+                <figure><img src="tabby-bobo.jpg" alt="Gambar 2">
+                    <figcaption>Lily Miauw</figcaption>
+                </figure>
+                <figure><img src="nunduk-black-cat.jpg" alt="Gambar 3">
+                    <figcaption>Max Meow</figcaption>
+                </figure>
+                <figure><img src="tabby-gembul.jpg" alt="Gambar 4">
+                    <figcaption>Lucy Miauw</figcaption></figure>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="container-section bg-contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p class="subtitle">Pilih media yang ingin kamu gunakan untuk mengirim pesan:</p>
+    </div>
+
+        <!-- FORM 1: EMAIL -->
+        <div id="email-tab" class="tab-content active-content">
+    <h3>Kirim Pesan via Email</h3>
+    <form onsubmit="sendEmail(event)" class="contact-form">
+        <input type="text" id="email-name" placeholder="Tulis nama Anda..." required>
+        <textarea id="email-msg" rows="4" placeholder="Tulis pesan email Anda di sini..."></textarea>
+        <button type="submit" class="btn-submit btn-email-style">Kirim</button>
+    </form>
+    </div>
+
+        <!-- FORM 2: WHATSAPP -->
+        <div id="wa-tab" class="tab-content">
+            <h3>Kirim Pesan via WhatsApp</h3>
+            <form onsubmit="sendWA(event)" class="contact-form">
+                <input type="text" id="wa-name" placeholder="Tulis nama Anda...">
+                <textarea id="wa-msg" rows="4" placeholder="Tulis pesan WhatsApp Anda di sini..."></textarea>
+                <!-- Ganti nomor 628xxxxxxxxxx pakai nomor WA kamu -->
+                <button type="submit" class="btn-submit btn-wa-style">Kirim ke WhatsApp</button>
+            </form>
+        </div>
+
+        <!-- FORM 3: LINKEDIN -->
+        <div id="linkedin-tab" class="tab-content">
+            <h3>Kirim Pesan via LinkedIn</h3>
+            <form onsubmit="sendLinkedIn(event)" class="contact-form">
+                <textarea id="li-msg" rows="4" placeholder="Tulis draft pesan/sapaan untuk LinkedIn di sini..."></textarea>
+                <p class="hint-text">*Pesan akan disalin otomatis, lalu profil LinkedIn akan terbuka untuk mengirim pesan.</p>
+                <!-- Ganti username-kamu dengan username LinkedIn kamu -->
+                <button type="submit" class="btn-submit btn-li-style">Buka Profil LinkedIn</button>
+            </form>
+        </div>
+    </div>
+    </section>
+
+    <script>
+        function toggleNav() {
+            document.getElementById("nav-menu").classList.toggle("show");
+        }
+    </script>
+
+    <footer>
+        <p>🥑&copy; 2026 Putri Meidiani. All rights reserved.🥑</p>
+    </footer>
 </body>
 </html>
